@@ -53,12 +53,15 @@ export default function Feedback() {
     'w-full px-4 py-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-brand-400 focus:border-transparent'
 
   return (
-    <main className="min-h-screen bg-slate-50 py-12 px-6">
+    <main
+      className="min-h-screen py-10 px-6"
+      style={{ background: 'linear-gradient(135deg, #dde3fd 0%, #e4d6fb 30%, #d7e6fd 65%, #f8fafc 100%)' }}
+    >
       <div className="max-w-xl mx-auto">
-        <a href="#home" className="text-sm text-brand-600 hover:underline">
-          ← snasquare.com
+        <a href="#home" aria-label="SNA Square">
+          <img src="img/logo1.svg" alt="SNA Square" className="h-9 brightness-0" />
         </a>
-        <h1 className="mt-4 text-3xl font-bold text-slate-900 tracking-tight">
+        <h1 className="mt-8 text-3xl font-bold text-slate-900 tracking-tight">
           {initial.name ? `Hi ${initial.name.split(' ')[0]}, ` : ''}a quick word about working with us?
         </h1>
         <p className="mt-3 text-slate-600">
@@ -122,7 +125,7 @@ export default function Feedback() {
               <button
                 disabled={!valid}
                 onClick={() => send('whatsapp')}
-                className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 text-white font-semibold hover:bg-emerald-700 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-600 text-white font-semibold hover:bg-brand-700 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 <MessageCircle size={18} /> Send on WhatsApp
               </button>
@@ -136,6 +139,9 @@ export default function Feedback() {
             </div>
           )}
         </div>
+        <p className="mt-6 text-center text-xs text-slate-500">
+          SNA Square · CRM and Workforce Management · snasquare.com
+        </p>
       </div>
     </main>
   )
