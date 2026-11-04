@@ -11,7 +11,7 @@ export default function Footer() {
 
         <nav className="flex items-center gap-6 text-sm">
           <a href="#home" className="hover:text-white transition-colors">Home</a>
-          <a href="#services" className="hover:text-white transition-colors">Services</a>
+          <a href="#products" className="hover:text-white transition-colors">Products</a>
           <a href="#contact" className="hover:text-white transition-colors">Contact</a>
           <a
             href="https://wa.me/917483984767"

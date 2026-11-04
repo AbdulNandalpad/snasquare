@@ -3,7 +3,7 @@ import { Menu, X } from 'lucide-react'
 
 const navLinks = [
   { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
+  { label: 'Products', href: '#products' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -46,7 +46,7 @@ export default function Navbar() {
             rel="noopener noreferrer"
             className="ml-2 px-4 py-2 rounded-lg bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors shadow-sm"
           >
-            Get Started
+            Book a demo
           </a>
         </nav>
 
@@ -79,7 +79,7 @@ export default function Navbar() {
             rel="noopener noreferrer"
             className="px-4 py-2 rounded-lg bg-slate-900 text-white text-sm font-semibold text-center"
           >
-            Get Started
+            Book a demo
           </a>
         </div>
       )}
