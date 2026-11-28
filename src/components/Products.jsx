@@ -1,9 +1,9 @@
-import { Check, ArrowRight } from 'lucide-react'
+import { Check, ArrowRight, ArrowUpRight } from 'lucide-react'
 
 const products = [
   {
     id: 'crm',
-    tag: 'CRM',
+    tag: 'CRM module',
     title: 'Sales Cloud and Service Cloud',
     description:
       'Every customer, contact, asset, quote, job and invoice under one account — from first enquiry to payment.',
@@ -18,7 +18,7 @@ const products = [
   },
   {
     id: 'wfm',
-    tag: 'WFM',
+    tag: 'WFM module',
     title: 'Workforce Management',
     description:
       'Punch in by phone or kiosk with face and location. Hours land on projects by themselves and turn into invoices.',
@@ -38,16 +38,42 @@ export default function Products() {
   return (
     <section id="products" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-10">
           <span className="inline-block mb-3 px-3 py-1 rounded-full bg-brand-50 text-brand-600 text-xs font-semibold tracking-wide uppercase border border-brand-100">
-            BPMSquare
+            Our product
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
-            Two products. One customer record.
+            One product. Two modules. One customer record.
           </h2>
           <p className="mt-4 text-slate-500 text-lg leading-relaxed">
             Switch on the parts you use. Each one appears the same day, on screen and on the API.
           </p>
+        </div>
+
+        <div className="mb-20 rounded-3xl border border-slate-200 bg-gradient-to-br from-slate-50 to-brand-50 p-6 sm:p-8 shadow-sm flex flex-col md:flex-row items-center gap-6 md:gap-10">
+          <img src="img/bpmsquare/lockup.svg" alt="BPMSquare" className="h-14 sm:h-16 w-auto flex-none" />
+          <p className="flex-1 text-center md:text-left text-slate-700 leading-relaxed">
+            <span className="font-semibold text-slate-900">BPMSquare is the product SNA Square builds.</span>{' '}
+            CRM and workforce management on one platform, used in production by real companies.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-3 flex-none">
+            <a
+              href="https://www.bpmsquare.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-colors shadow-md shadow-brand-500/30"
+            >
+              Visit bpmsquare.com <ArrowUpRight size={16} />
+            </a>
+            <a
+              href="https://wa.me/917483984767"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 font-semibold hover:border-brand-400 hover:text-brand-600 transition-colors"
+            >
+              Book a demo
+            </a>
+          </div>
         </div>
 
         <div className="space-y-20">
@@ -82,7 +108,7 @@ export default function Products() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 mt-8 text-sm font-semibold text-brand-600 hover:text-brand-700 transition-colors"
                 >
-                  See it on bpmsquare.com <ArrowRight size={16} />
+                  See this module on BPMSquare <ArrowRight size={16} />
                 </a>
               </div>
 

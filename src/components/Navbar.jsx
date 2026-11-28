@@ -1,11 +1,29 @@
 import { useState, useEffect } from 'react'
-import { Menu, X } from 'lucide-react'
+import { Menu, X, ArrowUpRight } from 'lucide-react'
 
 const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'Products', href: '#products' },
   { label: 'Contact', href: '#contact' },
 ]
+
+const BPM_URL = 'https://www.bpmsquare.com/'
+
+function BpmLink({ onClick, className = '' }) {
+  return (
+    <a
+      href={BPM_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      onClick={onClick}
+      className={`inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-3.5 py-1.5 text-sm font-semibold text-brand-700 hover:bg-brand-100 transition-colors ${className}`}
+    >
+      <img src="img/bpmsquare/mark.svg" alt="" className="h-5 w-5" />
+      BPMSquare
+      <ArrowUpRight size={14} />
+    </a>
+  )
+}
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -40,6 +58,7 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
+          <BpmLink />
           <a
             href="https://wa.me/917483984767"
             target="_blank"
@@ -73,6 +92,7 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
+          <BpmLink onClick={() => setOpen(false)} className="self-start" />
           <a
             href="https://wa.me/917483984767"
             target="_blank"

@@ -12,6 +12,14 @@ export default function Footer() {
         <nav className="flex items-center gap-6 text-sm">
           <a href="#home" className="hover:text-white transition-colors">Home</a>
           <a href="#products" className="hover:text-white transition-colors">Products</a>
+          <a
+            href="https://www.bpmsquare.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-white transition-colors"
+          >
+            BPMSquare
+          </a>
           <a href="#contact" className="hover:text-white transition-colors">Contact</a>
           <a
             href="https://wa.me/917483984767"
