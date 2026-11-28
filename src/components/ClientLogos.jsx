@@ -1,6 +1,7 @@
 const clients = [
   { name: 'BIM Infotech', logo: 'img/bim-infotech-logo.png' },
   { name: 'Vikas Pioneers', logo: 'img/vikas-pioneers-logo.png' },
+  { name: 'IoTronik Systems', logo: null },
 ]
 
 export default function ClientLogos() {
