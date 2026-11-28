@@ -26,7 +26,9 @@ export default function Hero() {
             <span className="text-brand-500">one platform.</span>
           </h1>
           <p className="mt-6 text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-            SNA Square builds <strong className="text-slate-900">BPMSquare</strong> — customers,
+            SNA Square builds{' '}
+            <a href={BPM_URL} target="_blank" rel="noopener noreferrer" className="font-bold text-slate-900 underline decoration-brand-300 underline-offset-4 hover:decoration-brand-500">BPMSquare</a>{' '}
+            — customers,
             quotes, jobs, attendance, projects and invoices on one record. No spreadsheets, no
             timesheets.
           </p>
@@ -54,8 +56,9 @@ export default function Hero() {
               href={BPM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-slate-300 bg-white/60 text-slate-800 font-semibold hover:border-brand-400 hover:text-brand-600 transition-all"
+              className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-brand-600 text-white font-semibold hover:bg-brand-700 transition-all shadow-md shadow-brand-500/30 hover:shadow-lg"
             >
+              <img src="img/bpmsquare/mark.svg" alt="" className="h-5 w-5" />
               Visit BPMSquare
               <ArrowRight size={16} />
             </a>
@@ -63,7 +66,13 @@ export default function Hero() {
         </div>
 
         <div className="relative">
-          <div className="rounded-2xl bg-white shadow-2xl shadow-brand-500/20 border border-slate-200 overflow-hidden">
+          <a
+            href={BPM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open BPMSquare"
+            className="block rounded-2xl bg-white shadow-2xl shadow-brand-500/20 border border-slate-200 overflow-hidden transition-transform hover:-translate-y-0.5"
+          >
             <div className="flex items-center gap-2 px-4 py-3 bg-slate-100 border-b border-slate-200">
               <span className="w-3 h-3 rounded-full bg-red-400" />
               <span className="w-3 h-3 rounded-full bg-amber-400" />
@@ -75,7 +84,7 @@ export default function Hero() {
               alt="BPMSquare dashboard"
               className="w-full h-auto block"
             />
-          </div>
+          </a>
           <p className="mt-3 text-center lg:text-right text-xs text-slate-500">
             Real product screens. Company and employee names are fictional.
           </p>
